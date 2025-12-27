@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+debug_output.txt
+debug_links.txt

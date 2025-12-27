@@ -1,0 +1,69 @@
+# Learning Path: AZ-305 Microsoft Azure Architect Design Prerequisites
+Source: https://learn.microsoft.com/en-us/training/paths/microsoft-azure-architect-design-prerequisites/
+
+## Table of Contents
+
+- Module (1/6): Describe the core architectural components of Azure
+  - Unit (1/9): Introduction
+  - Unit (2/9): What is Microsoft Azure
+  - Unit (3/9): Get started with Azure accounts
+  - Unit (4/9): Exercise - Explore interacting with Azure
+  - Unit (5/9): Describe Azure physical infrastructure
+  - Unit (6/9): Describe Azure management infrastructure
+  - Unit (7/9): Exercise - Create an Azure resource
+  - Unit (8/9): Module assessment
+  - Unit (9/9): Summary
+- Module (2/6): Describe Azure compute and networking services
+  - Unit (1/14): Introduction
+  - Unit (2/14): Describe Azure virtual machines
+  - Unit (3/14): Exercise - Create an Azure virtual machine
+  - Unit (4/14): Describe Azure virtual desktop
+  - Unit (5/14): Describe Azure containers
+  - Unit (6/14): Describe Azure functions
+  - Unit (7/14): Describe application hosting options
+  - Unit (8/14): Describe Azure virtual networking
+  - Unit (9/14): Exercise - Configure network access
+  - Unit (10/14): Describe Azure virtual private networks
+  - Unit (11/14): Describe Azure ExpressRoute
+  - Unit (12/14): Describe Azure DNS
+  - Unit (13/14): Module assessment
+  - Unit (14/14): Summary
+- Module (3/6): Describe Azure storage services
+  - Unit (1/9): Introduction
+  - Unit (2/9): Describe Azure storage accounts
+  - Unit (3/9): Describe Azure storage redundancy
+  - Unit (4/9): Describe Azure storage services
+  - Unit (5/9): Exercise - Create a storage blob
+  - Unit (6/9): Identify Azure data migration options
+  - Unit (7/9): Identify Azure file movement options
+  - Unit (8/9): Module assessment
+  - Unit (9/9): Summary
+- Module (4/6): Describe Azure identity, access, and security
+  - Unit (1/11): Introduction
+  - Unit (2/11): Describe Azure directory services
+  - Unit (3/11): Describe Azure authentication methods
+  - Unit (4/11): Describe Azure external identities
+  - Unit (5/11): Describe Azure conditional access
+  - Unit (6/11): Describe Azure role-based access control
+  - Unit (7/11): Describe Zero Trust model
+  - Unit (8/11): Describe defense-in-depth
+  - Unit (9/11): Describe Microsoft Defender for Cloud
+  - Unit (10/11): Module assessment
+  - Unit (11/11): Summary
+- Module (5/6): Introduction to the Microsoft Cloud Adoption Framework
+  - Unit (1/12): Introduction
+  - Unit (2/12): Strategy
+  - Unit (3/12): Plan
+  - Unit (4/12): Ready
+  - Unit (5/12): Migrate
+  - Unit (6/12): Modernize
+  - Unit (7/12): Cloud-native
+  - Unit (8/12): Govern
+  - Unit (9/12): Manage
+  - Unit (10/12): Secure
+  - Unit (11/12): Module assessment
+  - Unit (12/12): Summary
+- Module (6/6): Introduction to the Microsoft Azure Well-Architected Framework
+  - Unit (1/3): Introduction
+  - Unit (2/3): Azure Well-Architected Framework pillars
+  - Unit (3/3): Summary

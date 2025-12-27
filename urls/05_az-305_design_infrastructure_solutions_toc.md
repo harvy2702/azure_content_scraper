@@ -1,0 +1,51 @@
+# Learning Path: AZ-305: Design infrastructure solutions
+Source: https://learn.microsoft.com/en-us/training/paths/design-infranstructure-solutions/
+
+## Table of Contents
+
+- Module (1/4): Design an Azure compute solution
+  - Unit (1/11): Introduction
+  - Unit (2/11): Choose an Azure compute service
+  - Unit (3/11): Design for Azure Virtual Machines solutions
+  - Unit (4/11): Design for Azure Batch solutions
+  - Unit (5/11): Design for Azure App Service solutions
+  - Unit (6/11): Design for Azure Container Instances solutions
+  - Unit (7/11): Design for Azure Kubernetes Service solutions
+  - Unit (8/11): Design for Azure Functions solutions
+  - Unit (9/11): Design for Azure Logic Apps solutions
+  - Unit (10/11): Module assessment
+  - Unit (11/11): Summary and resources
+- Module (2/4): Design an application architecture
+  - Unit (1/11): Introduction
+  - Unit (2/11): Describe message and event scenarios
+  - Unit (3/11): Design a messaging solution
+  - Unit (4/11): Design an Azure Event Hubs messaging solution
+  - Unit (5/11): Design an event-driven solution
+  - Unit (6/11): Design a caching solution
+  - Unit (7/11): Design API integration
+  - Unit (8/11): Design an automated app deployment solution
+  - Unit (9/11): Design an app configuration management solution
+  - Unit (10/11): Module assessment
+  - Unit (11/11): Summary and resources
+- Module (3/4): Design network solutions
+  - Unit (1/10): Introduction
+  - Unit (2/10): Recommend a network architecture solution based on workload requirements
+  - Unit (3/10): Design patterns for Azure network connectivity services
+  - Unit (4/10): Design outbound connectivity and routing
+  - Unit (5/10): Design for on-premises connectivity to Azure Virtual Network
+  - Unit (6/10): Choose an application delivery service
+  - Unit (7/10): Design for application delivery services
+  - Unit (8/10): Design for application protection services
+  - Unit (9/10): Module assessment
+  - Unit (10/10): Summary and resources
+- Module (4/4): Design migrations
+  - Unit (1/10): Introduction
+  - Unit (2/10): Evaluate migration with the Cloud Adoption Framework
+  - Unit (3/10): Describe the Azure migration framework
+  - Unit (4/10): Assess your on-premises workloads
+  - Unit (5/10): Select a migration tool
+  - Unit (6/10): Migrate your structured data in databases
+  - Unit (7/10): Select an online storage migration tool for unstructured data
+  - Unit (8/10): Migrate offline data
+  - Unit (9/10): Module assessment
+  - Unit (10/10): Summary and resources
