@@ -1,0 +1,341 @@
+============================================================
+AZ-104 HTML → EPUB Direct Converter
+============================================================
+
+This converter goes directly from HTML to EPUB,
+preserving more formatting than the Markdown approach.
+
+
+============================================================
+[1/6] Prerequisites for Azure Administrators
+============================================================
+URL: https://learn.microsoft.com/en-us/training/paths/az-104-administrator-prerequisites/
+Found 3 modules
+  Module 1/3: intro-to-azure-cloud-shell
+    Unit 1/6: 1-introduction
+    Unit 2/6: 2-what-is-azure-cloud-shell
+    Unit 3/6: 3-how-azure-cloud-shell-works
+    Unit 4/6: 4-when-to-use-azure-cloud-shell
+    Unit 5/6: 5-knowledge-check
+    Unit 6/6: 6-summary
+  Module 2/3: introduction-to-powershell
+    Unit 1/7: 1-introduction
+    Unit 2/7: 2-what-is-powershell
+    Unit 3/7: 3-exercise-powershell
+    Unit 4/7: 4-cmdlets
+    Unit 5/7: 5-exercise-cmdlets
+    Unit 6/7: 6-knowledge-check
+    Unit 7/7: 7-summary
+  Module 3/3: create-azure-resource-manager-template-vs-code
+    Unit 1/7: 1-introduction
+    Unit 2/7: 2-explore-template-structure
+    Unit 3/7: 3-exercise-create-and-deploy-template
+    Unit 4/7: 4-add-flexibility-arm-template
+    Unit 5/7: 5-exercise-parameters-output
+    Unit 6/7: 6-knowledge-check
+    Unit 7/7: 7-summary
+
+  HTML file created: 172.2 KB
+  Converting to EPUB...
+  ✓ EPUB created: AZ-104 01 Prerequisites for Azure Administrators.epub (0.94 MB)
+
+============================================================
+[2/6] Manage Identities and Governance in Azure
+============================================================
+URL: https://learn.microsoft.com/en-us/training/paths/az-104-manage-identities-governance/
+Found 6 modules
+  Module 1/6: understand-azure-active-directory
+    Unit 1/8: 1-introduction
+    Unit 2/8: 2-examine-azure-active-directory
+    Unit 3/8: 3-compare-azure-active-directory-domain-services
+    Unit 4/8: 4-examine-azure-directory-service-cloud-apps
+    Unit 5/8: 5-compare-azure-premium-p1-p2-plans
+    Unit 6/8: 6-examine-azure-domain-services
+    Unit 7/8: 7-knowledge-check
+    Unit 8/8: 8-summary
+  Module 2/6: create-configure-manage-identities
+    Unit 1/14: 1-introduction
+    Unit 2/14: 2-users
+    Unit 3/14: 3-exercise-assign-licenses-users
+    Unit 4/14: 4-exercise-restore-remove-deleted-users
+    Unit 5/14: 5-groups
+    Unit 6/14: 6-exercise-add-groups-azure-active-directory
+    Unit 7/14: 7-configure-manage-device-registration
+    Unit 8/14: 8-manage-licenses
+    Unit 9/14: 9-exercise-change-group-license-assignments
+    Unit 10/14: 10-exercise-change-user-license-assignments
+    Unit 11/14: 11-create-custom-security-attributes
+    Unit 12/14: 12-explore-automatic-user-creation
+    Unit 13/14: 13-knowledge-check
+    Unit 14/14: 14-summary-resources
+  Module 3/6: describe-core-architectural-components-of-azure
+    Unit 1/9: 1-introduction
+    Unit 2/9: 2-what-microsoft-azure
+    Unit 3/9: 3-get-started-azure-accounts
+    Unit 4/9: 4-exercise-explore-learn-sandbox
+    Unit 5/9: 5-describe-azure-physical-infrastructure
+    Unit 6/9: 6-describe-azure-management-infrastructure
+    Unit 7/9: 7-exercise-create-azure-resource
+    Unit 8/9: 8-knowledge-check
+    Unit 9/9: 9-summary
+  Module 4/6: sovereignty-policy-initiatives
+    Unit 1/8: overview
+    Unit 2/8: cloud-adoption-framework
+    Unit 3/8: azure-policy-design-principles
+    Unit 4/8: azure-policy-resources
+    Unit 5/8: azure-policy-definitions
+    Unit 6/8: azure-policies-evaluation-resources
+    Unit 7/8: check
+    Unit 8/8: summary
+  Module 5/6: secure-azure-resources-with-rbac
+    Unit 1/8: 1-introduction
+    Unit 2/8: 2-rbac-overview
+    Unit 3/8: 3-knowledge-check-rbac-overview
+    Unit 4/8: 4-list-access
+    Unit 5/8: 5-grant-access
+    Unit 6/8: 6-view-activity-logs
+    Unit 7/8: 7-knowledge-check-rbac
+    Unit 8/8: 8-summary
+  Module 6/6: allow-users-reset-their-password
+    Unit 1/6: 1-introduction
+    Unit 2/6: 2-self-service-password-reset
+    Unit 3/6: 3-implement-azure-ad-self-service-password-reset
+    Unit 4/6: 4-exercise-set-up-self-service-password-reset
+    Unit 5/6: 5-exercise-customize-directory-branding
+    Unit 6/6: 6-summary
+
+  HTML file created: 471.6 KB
+  Converting to EPUB...
+  ✓ EPUB created: AZ-104 02 Manage Identities and Governance in Azure.epub (6.66 MB)
+
+============================================================
+[3/6] Configure and Manage Virtual Networks for Azure Administrators
+============================================================
+URL: https://learn.microsoft.com/en-us/training/paths/az-104-manage-virtual-networks/
+Found 8 modules
+  Module 1/8: configure-virtual-networks
+    Unit 1/11: 1-introduction
+    Unit 2/11: 2-plan-virtual-networks
+    Unit 3/11: 3-create-subnets
+    Unit 4/11: 4-create-virtual-networks
+    Unit 5/11: 5-plan-addressing
+    Unit 6/11: 6-create-public-ip-addressing
+    Unit 7/11: 7-associate-public-ip-addresses
+    Unit 8/11: 8-associate-private-ip-addresses
+    Unit 9/11: 9-simulation-create-networks
+    Unit 10/11: 10-knowledge-check
+    Unit 11/11: 11-summary-resources
+  Module 2/8: configure-network-security-groups
+    Unit 1/9: 1-introduction
+    Unit 2/9: 2-implement-network-security-groups
+    Unit 3/9: 3-determine-network-security-groups-rules
+    Unit 4/9: 4-determine-network-security-groups-effective-rules
+    Unit 5/9: 5-create-network-security-groups-rules
+    Unit 6/9: 6-implement-asgs
+    Unit 7/9: 7-simulation-create-network-groups
+    Unit 8/9: 8-knowledge-check
+    Unit 9/9: 9-summary-resources
+  Module 3/8: host-domain-azure-dns
+    Unit 1/7: 1-introduction
+    Unit 2/7: 2-what-is-azure-dns
+    Unit 3/7: 3-configure-azure-dns-host-domain
+    Unit 4/7: 4-exercise-create-dns-zone-a-record
+    Unit 5/7: 5-resolve-name-alias-record
+    Unit 6/7: 6-exercise-create-alias-records
+    Unit 7/7: 7-summary
+  Module 4/8: configure-vnet-peering
+    Unit 1/8: 1-introduction
+    Unit 2/8: 2-determine-uses
+    Unit 3/8: 3-determine-gateway-transit-connectivity
+    Unit 4/8: 4-create
+    Unit 5/8: 5-determine-service-chaining-uses
+    Unit 6/8: 6-simulation-peering
+    Unit 7/8: 7-knowledge-check
+    Unit 8/8: 8-summary-resources
+  Module 5/8: control-network-traffic-flow-with-routes
+    Unit 1/7: 1-introduction
+    Unit 2/7: 2-azure-virtual-network-route
+    Unit 3/7: 3-exercise-create-custom-routes
+    Unit 4/7: 4-network-virtual-appliances
+    Unit 5/7: 5-exercise-create-nva-vm
+    Unit 6/7: 6-exercise-route-traffic-through-nva
+    Unit 7/7: 7-summary
+  Module 6/8: intro-to-azure-load-balancer
+    Unit 1/6: 1-introduction
+    Unit 2/6: 2-what-is-azure-load-balancer
+    Unit 3/6: 3-how-azure-load-balancer-works
+    Unit 4/6: 4-when-to-use-azure-load-balancer
+    Unit 5/6: 5-knowledge-check
+    Unit 6/6: 6-summary
+  Module 7/8: intro-to-azure-application-gateway
+    Unit 1/6: 1-introduction
+    Unit 2/6: 2-what-is-azure-application-gateway
+    Unit 3/6: 3-how-azure-application-gateway-works
+    Unit 4/6: 4-when-to-use-azure-application-gateway
+    Unit 5/6: 5-knowledge-check
+    Unit 6/6: 6-summary
+  Module 8/8: intro-to-azure-network-watcher
+    Unit 1/6: 1-introduction
+    Unit 2/6: 2-what-is-azure-network-watcher
+    Unit 3/6: 3-how-azure-network-watcher-works
+    Unit 4/6: 4-when-to-use-azure-network-watcher
+    Unit 5/6: 5-knowledge-check
+    Unit 6/6: 6-summary
+
+  HTML file created: 459.6 KB
+  Converting to EPUB...
+  ✓ EPUB created: AZ-104 03 Configure and Manage Virtual Networks for Azure Administrators.epub (3.12 MB)
+
+============================================================
+[4/6] Implement and Manage Storage in Azure
+============================================================
+URL: https://learn.microsoft.com/en-us/training/paths/az-104-manage-storage/
+Found 4 modules
+  Module 1/4: configure-storage-accounts
+    Unit 1/9: 1-introduction
+    Unit 2/9: 2-implement-azure-storage
+    Unit 3/9: 3-explore-azure-storage-services
+    Unit 4/9: 4-determine-storage-account-kinds
+    Unit 5/9: 5-determine-replication-strategies
+    Unit 6/9: 6-access-storage
+    Unit 7/9: 7-secure-storage-endpoints
+    Unit 8/9: 8-knowledge-check
+    Unit 9/9: 9-summary-resources
+  Module 2/4: configure-blob-storage
+    Unit 1/11: 1-introduction
+    Unit 2/11: 2-implement
+    Unit 3/11: 3-create-blob-containers
+    Unit 4/11: 4-create-blob-access-tiers
+    Unit 5/11: 5-add-blob-lifecycle-management-rules
+    Unit 6/11: 6-determine-blob-object-replication
+    Unit 7/11: 7-upload-blobs
+    Unit 8/11: 8-determine-storage-pricing
+    Unit 9/11: 9-simulation-blobs
+    Unit 10/11: 10-knowledge-check
+    Unit 11/11: 11-summary-resources
+  Module 3/4: configure-storage-security
+    Unit 1/10: 1-introduction
+    Unit 2/10: 2-review-strategies
+    Unit 3/10: 3-create-shared-access-signatures
+    Unit 4/10: 4-identify-uri-sas-parameters
+    Unit 5/10: 5-determine-storage-service-encryption
+    Unit 6/10: 6-create-customer-managed-keys
+    Unit 7/10: 7-apply-best-practices
+    Unit 8/10: 8-simulation-storage
+    Unit 9/10: 9-knowledge-check
+    Unit 10/10: 10-summary-resources
+  Module 4/4: configure-azure-files-file-sync
+    Unit 1/9: 1-introduction
+    Unit 2/9: 2-compare-files-to-blobs
+    Unit 3/9: 3-manage-file-shares
+    Unit 4/9: 4-create-file-share-snapshots
+    Unit 5/9: 5-implement-file-sync
+    Unit 6/9: 6-identify-components
+    Unit 7/9: 7-deploy-azure-file-sync
+    Unit 8/9: 8-knowledge-check
+    Unit 9/9: 9-summary-resources
+
+  HTML file created: 272.2 KB
+  Converting to EPUB...
+  ✓ EPUB created: AZ-104 04 Implement and Manage Storage in Azure.epub (1.55 MB)
+
+============================================================
+[5/6] Deploy and Manage Azure Compute Resources
+============================================================
+URL: https://learn.microsoft.com/en-us/training/paths/az-104-manage-compute-resources/
+Found 5 modules
+  Module 1/5: intro-to-azure-virtual-machines
+    Unit 1/8: 1-introduction
+    Unit 2/8: 2-compile-a-checklist-for-creating-a-vm
+    Unit 3/8: 3-create-a-vm
+    Unit 4/8: 4-describe-other-create-vm-options
+    Unit 5/8: 5-high-availability
+    Unit 6/8: 6-backup-services
+    Unit 7/8: 7-knowledge-check
+    Unit 8/8: 8-summary
+  Module 2/5: configure-virtual-machine-availability
+    Unit 1/12: 1-introduction
+    Unit 2/12: 2-plan-for-maintenance-downtime
+    Unit 3/12: 3-setup-availability-sets
+    Unit 4/12: 4-review-update-fault-domains
+    Unit 5/12: 5-review-availability-zones
+    Unit 6/12: 6-compare-vertical-horizontal-scaling
+    Unit 7/12: 7-implement-scale-sets
+    Unit 8/12: 8-create-scale-sets
+    Unit 9/12: 9-implement-autoscale
+    Unit 10/12: 10-configure-autoscale
+    Unit 11/12: 11-knowledge-check
+    Unit 12/12: 12-summary-resources
+  Module 3/5: configure-app-service-plans
+    Unit 1/7: 1-introduction
+    Unit 2/7: 2-implement-azure
+    Unit 3/7: 3-determine-plan-pricing
+    Unit 4/7: 4-scale-up-scale-out
+    Unit 5/7: 5-plan-scaling
+    Unit 6/7: 6-knowledge-check
+    Unit 7/7: 7-summary-resources
+  Module 4/5: configure-azure-app-services
+    Unit 1/13: 1-introduction
+    Unit 2/13: 2-implement
+    Unit 3/13: 3-create-app-service
+    Unit 4/13: 4-explore-continuous-integration-deployment
+    Unit 5/13: 5-create-deployment-slots
+    Unit 6/13: 6-add-deployment-slots
+    Unit 7/13: 7-secure-app-service
+    Unit 8/13: 8-create-custom-domain-names
+    Unit 9/13: 9-backup-app-service
+    Unit 10/13: 10-use-application-insights
+    Unit 11/13: 11-simulation-web-apps
+    Unit 12/13: 12-knowledge-check
+    Unit 13/13: 13-summary-resources
+  Module 5/5: configure-azure-container-instances
+    Unit 1/8: 1-introduction
+    Unit 2/8: 2-compare-containers-to-virtual-machines
+    Unit 3/8: 3-review
+    Unit 4/8: 4-implement-container-groups
+    Unit 5/8: 5-review-docker-platform
+    Unit 6/8: 6-simulation-containers
+    Unit 7/8: 7-knowledge-check
+    Unit 8/8: 8-summary-resources
+
+  HTML file created: 355.9 KB
+  Converting to EPUB...
+  ✓ EPUB created: AZ-104 05 Deploy and Manage Azure Compute Resources.epub (4.05 MB)
+
+============================================================
+[6/6] Monitor and Back Up Azure Resources
+============================================================
+URL: https://learn.microsoft.com/en-us/training/paths/az-104-monitor-backup-resources/
+Found 2 modules
+  Module 1/2: intro-to-azure-backup
+    Unit 1/6: 1-introduction
+    Unit 2/6: 2-what-is-azure-backup
+    Unit 3/6: 3-how-azure-backup-works
+    Unit 4/6: 4-when-to-use-azure-backup
+    Unit 5/6: 5-knowledge-check
+    Unit 6/6: 6-summary
+  Module 2/2: protect-virtual-machines-with-azure-backup
+    Unit 1/7: 1-introduction
+    Unit 2/7: 2-azure-backup-features-scenarios
+    Unit 3/7: 3-back-up-azure-virtual-machine
+    Unit 4/7: 4-exercise-back-up-azure-virtual-machine
+    Unit 5/7: 5-restore-virtual-machine-data
+    Unit 6/7: 6-exercise-restore-virtual-machine-data
+    Unit 7/7: 7-summary
+
+  HTML file created: 124.3 KB
+  Converting to EPUB...
+  ✓ EPUB created: AZ-104 06 Monitor and Back Up Azure Resources.epub (3.18 MB)
+
+============================================================
+COMPLETE: 6/6 EPUBs created
+Output directory: /Users/thuannguyenduc/Documents/learning/class/Flutter season2/game/azure_content_scraper/epub_html
+============================================================
+
+Generated files:
+  - AZ-104 01 Prerequisites for Azure Administrators.epub (0.94 MB)
+  - AZ-104 02 Manage Identities and Governance in Azure.epub (6.66 MB)
+  - AZ-104 03 Configure and Manage Virtual Networks for Azure Administrators.epub (3.12 MB)
+  - AZ-104 04 Implement and Manage Storage in Azure.epub (1.55 MB)
+  - AZ-104 05 Deploy and Manage Azure Compute Resources.epub (4.05 MB)
+  - AZ-104 06 Monitor and Back Up Azure Resources.epub (3.18 MB)
