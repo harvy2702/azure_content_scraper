@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AZ-104: Prerequisites for Azure Administrators</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #333;
+        }
+        h1 { color: #0078d4; border-bottom: 2px solid #0078d4; padding-bottom: 10px; }
+        h2 { 
+            color: #106ebe; 
+            margin-top: 2em;
+            background-color: #f0f6fc;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #0078d4;
+        }
+        h3 { 
+            color: #1a1a1a;
+            background-color: #fff8e6;
+            padding: 10px 15px;
+            border-left: 4px solid #ffc107;
+            margin-top: 1.5em;
+        }
+        .context {
+            background-color: #f5f5f5;
+            border-left: 4px solid #6c757d;
+            padding: 10px 15px;
+            margin: 1em 0;
+            font-style: italic;
+            color: #555;
+        }
+        .context strong {
+            color: #333;
+        }
+        code, pre {
+            background-color: #f4f4f4;
+            border-radius: 4px;
+            font-family: "Consolas", "Monaco", monospace;
+        }
+        pre { padding: 15px; overflow-x: auto; border: 1px solid #ddd; }
+        img { max-width: 100%; height: auto; display: block; margin: 1em auto; }
+        table { border-collapse: collapse; width: 100%; margin: 1em 0; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background-color: #f4f4f4; }
+        hr { border: none; border-top: 1px solid #ddd; margin: 2em 0; }
+        a { color: #0078d4; }
+    </style>
+</head>
+<body>
+
+
+<h1>Learning Path: AZ-104: Prerequisites for Azure Administrators</h1>
+<p><strong>Source:</strong> <a href="https://learn.microsoft.com/en-us/training/paths/az-104-administrator-prerequisites/">https://learn.microsoft.com/en-us/training/paths/az-104-administrator-prerequisites/</a></p>
+<hr>
+
+
+<h2>Module (1/3): Introduction to Azure Cloud Shell</h2>
+
+
+<div class="context">
+    <strong>Context:</strong> Module (1/3): Introduction to Azure Cloud Shell
+</div>
+
+
+<h3>Unit (1/6): Introduction</h3>
+
+<main class="layout-body-main has-body-background-dark" data-bi-name="content" dir="ltr" id="main" lang="en-us" role="main">
+<div data-main-column="">
+<!-- Article header -->
+<div class="background-color-body">
+<div class="background-color-body display-none-print" id="article-header">
+<div class="display-flex align-items-center justify-content-space-between uhf-container">
+<details class="popover" data-for="article-header-breadcrumbs" id="article-header-breadcrumbs-overflow-popover">
+<summary aria-label="All breadcrumbs" class="button button-clear button-primary button-sm inner-focus">
+<span class="icon">
+<span class="docon docon-more"></span>
+</span>
+</summary>
+<div class="popover-content padding-none" id="article-header-breadcrumbs-overflow"></div>
+</details>
+<bread-crumbs aria-label="Breadcrumbs" class="overflow-hidden flex-grow-1 margin-right-sm margin-right-md-tablet margin-right-lg-desktop margin-left-negative-xxs padding-left-xxs" data-test-id="article-header-breadcrumbs" id="article-header-breadcrumbs" role="group"></bread-crumbs>
+<div class="opacity-none margin-left-auto display-flex flex-wrap-no-wrap align-items-stretch" id="article-header-page-actions">
+<details class="popover popover-right" id="article-header-page-actions-overflow">
+<summary aria-label="More actions" class="justify-content-flex-start button button-clear button-sm button-primary inner-focus" title="More actions">
+<span aria-hidden="true" class="icon">
+<span class="docon docon-more-vertical"></span>
+</span>
+</summary>
+<div class="popover-content">
+<a class="button-sm inner-focus button button-clear button-block justify-content-flex-start text-align-left" data-bi-name="language-toggle" data-check-hidden="true" data-page-action-item="overflow-all" data-read-in-link="" hidden="" href="#" id="lang-link-overflow">
+<span aria-hidden="true" class="icon" data-read-in-link-icon="">
+<span class="docon docon-locale-globe"></span>
+</span>
+
+</a>
+
+
+</div>
+</details>
+</div>
+</div>
+</div>
+</div>
+<!-- Unit navigation menu -->
+<div class="background-color-body-medium position-sticky" style="z-index: 1020; inset-block-start: -1px;">
+<div class="modular-content-container padding-block-xxs">
+
+</div>
+</div>
+<!-- Main content area -->
+<div class="content"><div class="modular-content-container has-body-background box">
+<div class="section is-uniform position-relative" id="unit-inner-section">
+<h1 class="margin-right-xxl-desktop" id="module-unit-title">Introduction</h1>
+
+
+<div aria-hidden="true" hidden="" id="module-unit-module-assessment-message-container"></div>
+<div hidden="" id="module-unit-notification-container"></div>
+<div id="module-unit-content">
+<p>Azure Cloud Shell is a browser-accessible command-line experience for managing Azure resources. It provides the flexibility of choosing the shell experience that best suits the way you work, either Bash or PowerShell. Traditionally, to interact with Azure resources via command-line, you need to install the necessary components into your local computer (PC, Mac, Linux). With Cloud Shell, you have an authenticated, interactive shell that isn't part of a local machine.</p>
+<p>You're an IT admin for Contoso Corporation, responsible for the cloud infrastructure on which the company hosts its applications. These applications use different cloud resources, such as Azure VMs, Azure blob storage, Azure networking, and others. On many occasions, you're asked to perform operations on these cloud resources at moments when youâre not using your work laptop. In some cases, you have a friendâs laptop, a smartphone, or another personal PC.</p>
+<p>This module explains what Azure Cloud Shell does, how it works, and when you should choose to use Cloud Shell as a solution to meet your organization's needs.</p>
+<h2 id="learning-objectives">Learning objectives</h2>
+<p>In this module, you'll:</p>
+<ul>
+<li>Describe Azure Cloud Shell and the functionality it provides.</li>
+<li>Determine whether Cloud Shell meets the needs of your organization.</li>
+<li>Recognize how to use Cloud Shell and persist files for multiple sessions.</li>
+</ul>
+</div>
+<div class="modular-content-container" hidden="" id="next-section">
+</div>
+</div>
+</div>
+</div>
+<!-- Feedback area -->
+<div class="modular-content-container margin-block-xs">
+
+</div>
+<!-- Interactive footer area -->
+</div>
+</main>
+<hr>
+
+<div class="context">
+    <strong>Context:</strong> Module (1/3): Introduction to Azure Cloud Shell
+</div>
+
+
+<h3>Unit (2/6): What is Azure Cloud Shell?</h3>
+
+<main class="layout-body-main has-body-background-dark" data-bi-name="content" dir="ltr" id="main" lang="en-us" role="main">
+<div data-main-column="">
+<!-- Article header -->
+<div class="background-color-body">
+<div class="background-color-body display-none-print" id="article-header">
+<div class="display-flex align-items-center justify-content-space-between uhf-container">
+<details class="popover" data-for="article-header-breadcrumbs" id="article-header-breadcrumbs-overflow-popover">
+<summary aria-label="All breadcrumbs" class="button button-clear button-primary button-sm inner-focus">
+<span class="icon">
+<span class="docon docon-more"></span>
+</span>
+</summary>
+<div class="popover-content padding-none" id="article-header-breadcrumbs-overflow"></div>
+</details>
+<bread-crumbs aria-label="Breadcrumbs" class="overflow-hidden flex-grow-1 margin-right-sm margin-right-md-tablet margin-right-lg-desktop margin-left-negative-xxs padding-left-xxs" data-test-id="article-header-breadcrumbs" id="article-header-breadcrumbs" role="group"></bread-crumbs>
+<div class="opacity-none margin-left-auto display-flex flex-wrap-no-wrap align-items-stretch" id="article-header-page-actions">
+<details class="popover popover-right" id="article-header-page-actions-overflow">
+<summary aria-label="More actions" class="justify-content-flex-start button button-clear button-sm button-primary inner-focus" title="More actions">
+<span aria-hidden="true" class="icon">
+<span class="docon docon-more-vertical"></span>
+</span>
+</summary>
+<div class="popover-content">
+<a class="button-sm inner-focus button button-clear button-block justify-content-flex-start text-align-left" data-bi-name="language-toggle" data-check-hidden="true" data-page-action-item="overflow-all" data-read-in-link="" hidden="" href="#" id="lang-link-overflow">
+<span aria-hidden="true" class="icon" data-read-in-link-icon="">
+<span class="docon docon-locale-globe"></span>
+</span>
+
+</a>
+
+
+</div>
+</details>
+</div>
+</div>
+</div>
+</div>
+<!-- Unit navigation menu -->
+<div class="background-color-body-medium position-sticky" style="z-index: 1020; inset-block-start: -1px;">
+<div class="modular-content-container padding-block-xxs">
+
+</div>
+</div>
+<!-- Main content area -->
+<div class="content"><div class="modular-content-container has-body-background box">
+<div class="section is-uniform position-relative" id="unit-inner-section">
+<h1 class="margin-right-xxl-desktop" id="module-unit-title">What is Azure Cloud Shell?</h1>
+
+
+<div aria-hidden="true" hidden="" id="module-unit-module-assessment-message-container"></div>
+<div hidden="" id="module-unit-notification-container"></div>
+<div id="module-unit-content">
+<p>Azure Cloud Shell is a command-line environment you can access through your web browser. You can use this environment to manage Azure resources, including VMs, storage, and networking. Just like you do when using the Azure CLI or Azure PowerShell.</p>
+<p>Because Microsoft manages Cloud Shell, you always have access to the most recent versions of the Azure CLI and PowerShell modules right from any browser. You don't have to worry about keeping modules up to date. With Cloud Shell, you just open your browser and sign in. Just like that, you have access to a command-line environment fully connected with your account's permissions and the resources to which you have access. All that works in an infrastructure that's compliant with double encryption at rest by default. You don't need to take any further action!</p>
+<p>Azure Cloud Shell also provides cloud storage to persist files such as SSH keys, scripts, and more. This functionality lets you access important files in between sessions and with different machines. Finally, you can use the Cloud Shell editor to make changes to files, such as scripts, that are saved into this cloud storage directly from the Cloud Shell interface.</p>
+</div>
+<div class="modular-content-container" hidden="" id="next-section">
+</div>
+</div>
+</div>
+</div>
+<!-- Feedback area -->
+<div class="modular-content-container margin-block-xs">
+
+</div>
+<!-- Interactive footer area -->
+</div>
+</main>
+<hr>
+</body></html>
